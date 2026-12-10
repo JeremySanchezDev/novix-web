@@ -39,7 +39,7 @@ lienzo.addEventListener("click", (e) => orbe?.burst(e.clientX, e.clientY));
 /* El botón baja directamente el instalador de la última versión publicada. Si GitHub no
  * contesta, se queda apuntando a la página de la última versión, que también sirve. */
 async function enlazarInstalador() {
-  const respuesta = await fetch("https://api.github.com/repos/JeremySanchezDev/novix-releases/releases/latest");
+  const respuesta = await fetch("https://api.github.com/repos/JeremySanchezDev/novix-web/releases/latest");
   if (!respuesta.ok) return;
   const { assets, tag_name } = await respuesta.json();
   const instalador = assets.find((a) => a.name.endsWith("-setup.exe"));
