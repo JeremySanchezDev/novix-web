@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>N.O.V.I.X: asistente de voz gratis para Windows</title>
+  <meta name="description" content="N.O.V.I.X es un asistente de voz gratuito para Windows. Háblele, le responde y le avisa de sus mensajes.">
+  <meta name="theme-color" content="#100c16">
+  <meta property="og:title" content="N.O.V.I.X: asistente de voz gratis para Windows">
+  <meta property="og:description" content="Háblele a su computadora. Le responde y le avisa de sus mensajes.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%238b2bd6'/%3E%3Crect x='10' y='10' width='4' height='12' rx='2' fill='white'/%3E%3Crect x='18' y='10' width='4' height='12' rx='2' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <a class="marca" href="./">N.O.V.I.X</a>
+    <nav aria-label="Secciones">
+      <a href="#instalar">Instalar</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#apoyar">Apoyar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="escena">
+        <canvas id="orbe" role="img" aria-label="El orbe de N.O.V.I.X, que reacciona cuando le habla"></canvas>
+      </div>
+      <div class="isla-sitio"><p class="isla" id="isla" role="status">Toque una frase y mire cómo reacciona</p></div>
+      <div class="frases" role="group" aria-label="Pruebe el orbe">
+        <button type="button" data-frase="saludo">«Hey Novix»</button>
+        <button type="button" data-frase="musica">«Pon música»</button>
+        <button type="button" data-frase="agenda">«¿Qué tengo hoy?»</button>
+        <button type="button" data-frase="mensaje">Me llega un WhatsApp</button>
+      </div>
+
+      <h1>Háblele a su computadora</h1>
+      <p class="entrada">N.O.V.I.X vive en su escritorio, le escucha cuando lo llama y le responde con voz.</p>
+      <a class="boton" id="descargar" href="https://github.com/JeremySanchezDev/novix-releases/releases/latest">Descargar para Windows</a>
+      <p class="letra-chica" id="version">Gratis, sin crear cuenta.</p>
+
+      <div class="colores" role="group" aria-label="Color del orbe">
+        <button type="button" data-tono="276" data-sat="96" aria-label="Núcleo" aria-pressed="true"></button>
+        <button type="button" data-tono="222" data-sat="88" aria-label="Iris" aria-pressed="false"></button>
+        <button type="button" data-tono="190" data-sat="90" aria-label="Océano" aria-pressed="false"></button>
+        <button type="button" data-tono="152" data-sat="84" aria-label="Esmeralda" aria-pressed="false"></button>
+        <button type="button" data-tono="36" data-sat="90" aria-label="Ámbar" aria-pressed="false"></button>
+      </div>
+      <p class="letra-chica">Elija su color. En la app hay más.</p>
+    </section>
+
+    <section aria-labelledby="usos">
+      <h2 id="usos">En el día a día</h2>
+      <dl class="usos">
+        <div><dt>«Abre el navegador»</dt><dd>Abre programas, pone música y ordena sus archivos.</dd></div>
+        <div><dt>«Recuérdame llamar a mamá a las 6»</dt><dd>Guarda sus pendientes y le avisa a tiempo.</dd></div>
+        <div><dt>Le llega un WhatsApp</dt><dd>El orbe se estira y le muestra quién le escribió, sin interrumpir lo que está haciendo.</dd></div>
+        <div><dt>«Convierte este PDF a Word»</dt><dd>Arrastre el archivo sobre el orbe y él se encarga.</dd></div>
+      </dl>
+    </section>
+
+    <section id="instalar" aria-labelledby="pasos">
+      <h2 id="pasos">Instálelo en tres pasos</h2>
+      <ol class="pasos">
+        <li><b>Descárguelo</b> con el botón de arriba y abra el archivo.</li>
+        <li><b>Si Windows muestra un aviso azul</b>, pulse «Más información» y luego «Ejecutar de todas formas». Sale porque el programa es nuevo y todavía no tiene firma de editor.</li>
+        <li><b>Conecte su inteligencia artificial.</b> La guía de inicio le pide una clave del servicio que prefiera (Groq, Gemini, OpenAI y otros).</li>
+      </ol>
+    </section>
+
+    <section id="preguntas" aria-labelledby="dudas">
+      <h2 id="dudas">Preguntas frecuentes</h2>
+      <details>
+        <summary>¿De verdad es gratis?</summary>
+        <p>N.O.V.I.X sí. La inteligencia artificial que lo hace pensar la pone usted con su propia clave: varios servicios tienen un plan gratuito y otros cobran por uso.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa con mis datos?</summary>
+        <p>No tiene que crear una cuenta y no tenemos servidores. La voz se reconoce en su computadora; sus órdenes van solo al servicio de inteligencia artificial que usted eligió. <a href="privacidad.html">Política de privacidad</a>.</p>
+      </details>
+      <details>
+        <summary>¿Funciona sin internet?</summary>
+        <p>Le oye y le habla sin internet. Para pensar las respuestas necesita conexión, salvo que use un modelo instalado en su equipo con Ollama o LM Studio.</p>
+      </details>
+      <details>
+        <summary>¿Hay versión para Mac o celular?</summary>
+        <p>Por ahora solo Windows.</p>
+      </details>
+    </section>
+
+    <section id="apoyar" class="apoyar" aria-labelledby="apoyo">
+      <h2 id="apoyo">Apoye al creador</h2>
+      <p>Soy Jeremy y hago N.O.V.I.X por mi cuenta, desde Perú. Si le es útil, cualquier monto me ayuda a seguir mejorándolo. ¡Gracias!</p>
+      <div class="donar">
+        <a class="boton" href="https://paypal.me/JeremySanchezDev">Donar con PayPal</a>
+        <details class="yape">
+          <summary>Donar con Yape (Perú)</summary>
+          <img src="yape-qr.png" alt="Código QR de Yape de Jeremy Sánchez" width="240" height="319" loading="lazy">
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="privacidad.html">Política de privacidad</a>
+    <a href="mailto:jeremysanchezdev@gmail.com">jeremysanchezdev@gmail.com</a>
+  </footer>
+
+  <script src="orbe.js"></script>
+  <script src="portada.js"></script>
+</body>
+</html>
