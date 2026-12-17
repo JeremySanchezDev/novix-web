@@ -41,8 +41,21 @@ Di **«Hey Novix»**, pulsa **`Ctrl + M`** o abre su **isla flotante** con **`Ct
 - **Apps, ventanas y sistema:** abre programas, carpetas o webs, gestiona ventanas, ajusta volumen/brillo y revisa procesos activos.
 - **Archivos y conversor local:** busca, organiza tus descargas (con deshacer), y convierte documentos y medios en local (`PDF ↔ Word`, `Imágenes → PDF`, `MP4 → MP3`).
 - **Música reactiva:** controla Spotify, YouTube y cualquier reproductor de Windows; el orbe reacciona al ritmo real de la música que suena.
+- **Mover la canción en segundo plano:** *«ve al minuto 2:30»*, *«adelanta 30 segundos»* o arrastra la barra de minutos de la isla, sin abrir el reproductor (si el reproductor lo acepta).
+- **Parar con Esc dos veces:** detiene lo que hace, los permisos pendientes y la voz. Las acciones peligrosas esperan 3 segundos tras aprobarse, para poder arrepentirse.
+- **Tu celular como control de la PC (opcional, apagado de fábrica):** en la misma Wi-Fi, sin instalar nada. Vincula el celular con un código QR de un solo uso y un PIN; después entra solo, sin escribir el PIN, durante 30 días, y el PC le muestra un QR de entrada fijo. Tiene ocho botones sin gastar IA (anterior, reproducir, pausa, siguiente, bajar, subir, silenciar y bloquear), el orbe, y el micrófono del celular para hablarle (mantén pulsado o «Manos libres»). Si el PC se suspende o cambia de red, la dirección se actualiza sola. Desde el celular se aprueban acciones normales; apagar o borrar solo se aprueba en el PC, salvo que lo actives. Para que el navegador no avise de «conexión no privada», instala una vez el certificado propio de tu PC desde la propia página.
 - **Agenda, recordatorios y modo enfoque:** crea recordatorios con posposición rápida (*En 30 min*, *En 3 horas*, *Mañana a las 9*) y sesiones Pomodoro con anillo visual en el orbe.
 - **Resultados honestos y seguros:** distingue entre acciones confirmadas y enviadas sin confirmación, protege contra contenido externo no confiable y exige permiso antes de acciones sensibles.
+
+---
+
+### 📱 El celular, de un vistazo
+
+<div align="center">
+  <img src="./assets/05-celular-controles.png" alt="Página de control en el celular: orbe, ocho botones y micrófono" width="250" />
+  <img src="./assets/06-celular-conversacion.png" alt="Conversación desde el celular con los botones abajo" width="250" />
+  <img src="./assets/07-celular-vincular.png" alt="Vincular el celular con un nombre y un PIN" width="250" />
+</div>
 
 ---
 

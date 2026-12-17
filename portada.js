@@ -113,3 +113,27 @@ for (const boton of document.querySelectorAll("[data-frase]")) {
     frases[boton.dataset.frase]();
   });
 }
+
+/* La barra de minutos de la tarjeta de música: se arrastra y, si nadie la toca, avanza sola. */
+const rango = document.getElementById("tm-rango");
+const posicion = document.getElementById("tm-pos");
+if (rango && posicion) {
+  const reloj = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  const pintarRango = () => {
+    rango.style.setProperty("--p", `${(Number(rango.value) / Number(rango.max)) * 100}%`);
+    posicion.textContent = reloj(Number(rango.value));
+  };
+  rango.addEventListener("input", pintarRango);
+  pintarRango();
+  const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let tocada = false;
+  rango.addEventListener("pointerdown", () => (tocada = true));
+  rango.addEventListener("keydown", () => (tocada = true));
+  if (!quieto) {
+    setInterval(() => {
+      if (tocada || document.hidden) return;
+      rango.value = String((Number(rango.value) + 1) % (Number(rango.max) + 1));
+      pintarRango();
+    }, 1000);
+  }
+}
