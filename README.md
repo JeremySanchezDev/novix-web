@@ -43,6 +43,8 @@ Di **«Hey Novix»**, pulsa **`Ctrl + M`** o abre su **isla flotante** con **`Ct
 - **Música reactiva:** controla Spotify, YouTube y cualquier reproductor de Windows; el orbe reacciona al ritmo real de la música que suena.
 - **Mover la canción en segundo plano:** *«ve al minuto 2:30»*, *«adelanta 30 segundos»* o arrastra la barra de minutos de la isla, sin abrir el reproductor (si el reproductor lo acepta).
 - **Parar con Esc dos veces:** detiene lo que hace, los permisos pendientes y la voz. Las acciones peligrosas esperan 3 segundos tras aprobarse, para poder arrepentirse.
+- **Permisos por voz:** cuando pide permiso, basta con contestar «sí» o «no», también justo al acabar la pregunta.
+- **Menú del orbe:** con clic derecho lo callas, lo detienes, silencias el micrófono, lo ocultas o sales.
 - **Tu celular como control de la PC (opcional, apagado de fábrica):** en la misma Wi-Fi, sin instalar nada. Vincula el celular con un código QR de un solo uso y un PIN; después entra solo, sin escribir el PIN, durante 30 días, y el PC le muestra un QR de entrada fijo. Tiene ocho botones sin gastar IA (anterior, reproducir, pausa, siguiente, bajar, subir, silenciar y bloquear), el orbe, y el micrófono del celular para hablarle (mantén pulsado o «Manos libres»). Si el PC se suspende o cambia de red, la dirección se actualiza sola. Desde el celular se aprueban acciones normales; apagar o borrar solo se aprueba en el PC, salvo que lo actives. Para que el navegador no avise de «conexión no privada», instala una vez el certificado propio de tu PC desde la propia página.
 - **Agenda, recordatorios y modo enfoque:** crea recordatorios con posposición rápida (*En 30 min*, *En 3 horas*, *Mañana a las 9*) y sesiones Pomodoro con anillo visual en el orbe.
 - **Resultados honestos y seguros:** distingue entre acciones confirmadas y enviadas sin confirmación, protege contra contenido externo no confiable y exige permiso antes de acciones sensibles.
@@ -81,6 +83,7 @@ Di **«Hey Novix»**, pulsa **`Ctrl + M`** o abre su **isla flotante** con **`Ct
 - **Proactividad 2.0:** resumen de la mañana, avisos de batería baja o descargas terminadas con silencio mínimo y pausa automática mientras hablas.
 - **Horario de silencio:** define tu franja de descanso (por ejemplo `23:00` a `08:00`) para pausar avisos normales y notificaciones.
 - **Cola de ausencia sin cámara:** detecta inactividad de teclado/ratón en Windows, encola los avisos mientras no estás y te los resume al volver.
+- **Silencio con la PC bloqueada:** al bloquear Windows deja de hablar y cierra el micrófono; al desbloquear vuelve solo y te da los avisos que llegaron.
 
 ---
 
