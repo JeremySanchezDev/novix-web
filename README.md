@@ -4,7 +4,7 @@
 
 # N . O . V . I . X
 
-**Tu agente de voz para Windows, con oído y voz 100 % locales, isla flotante inteligente y control real de tu PC.**
+**Tu agente de voz para Windows, con oído y voz que funcionan sin internet, isla flotante inteligente y control real de tu PC.**
 
 [![Descargar última versión](https://img.shields.io/github/v/release/JeremySanchezDev/novix-web?label=Descargar%20Windows&color=e855a8&style=for-the-badge)](https://github.com/JeremySanchezDev/novix-web/releases/latest)
 [![Web oficial](https://img.shields.io/badge/Web%20oficial-novix--web-1e1526?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jeremysanchezdev.github.io/novix-web/)
@@ -17,24 +17,25 @@
 
 ## ¿Qué es N.O.V.I.X?
 
-**N.O.V.I.X** es un asistente de escritorio nativo para Windows construido en Rust y diseñado para acompañarte mientras trabajas, estudias o escuchas música — sin cuentas obligatorias, sin suscripciones y sin subir tus archivos ni tu voz a servidores propios.
+**N.O.V.I.X** es un asistente de escritorio nativo para Windows construido en Rust y diseñado para acompañarte mientras trabajas, estudias o escuchas música — sin cuentas obligatorias, sin suscripciones y sin servidores propios que reciban tus archivos o tu voz.
 
-Di **«Hey Novix»**, pulsa **`Ctrl + M`** o abre su **isla flotante** con **`Ctrl + Shift + Espacio`** para hablar o escribir desde cualquier ventana.
+Di **«Novix»** y tu orden, pulsa **`Ctrl + M`** o abre su **isla flotante** con **`Ctrl + Shift + Espacio`** para hablar o escribir desde cualquier ventana.
 
 ---
 
 ## Qué puede hacer N.O.V.I.X
 
-### 🎙️ Voz local en tiempo real (100 % offline)
-- **Activación manos libres:** responde a *«Hey Novix»* / *«Oye Novix»* con detección de voz local (**Silero VAD v5**).
-- **Transcripción en tu equipo:** reconoce lo que dices en español con **Whisper** corriendo en local.
-- **Voz de estudio offline:** **10 voces naturales** (`M1–M5`, `F1–F5`, 44.1 kHz) con **Supertonic 3**.
+### 🎙️ Voz en tiempo real, también sin internet
+- **Basta con su nombre:** *«Novix, pon música»*. Si solo dices *«Novix»*, contesta «Le escucho» y espera tu orden. La detección es local (**Silero VAD v5**).
+- **Te dice que te oyó:** contesta «Entendido» o «Déjeme ver», según lo que pidas, mientras prepara la respuesta.
+- **Transcripción en tu equipo o en la nube:** reconoce el español con **Whisper** en local. Con una clave de Groq u OpenAI, tus órdenes se transcriben en ese servicio, que es más rápido; se apaga en Ajustes › Voz › «Oído en la nube».
+- **Voz de estudio offline:** **10 voces naturales** (`M1–M5`, `F1–F5`, 44.1 kHz) con **Supertonic 3**, que lee de corrido y hace las pausas donde las haría una persona.
 - **Interrupción natural (AEC3):** puedes hablarle incluso mientras responde gracias a la cancelación de eco acústico integrada.
 
 ### 🧠 Cerebro flexible (tú eliges)
 - **Tu propia API key:** compatible con OpenAI, Groq, Gemini, OpenRouter y otros proveedores, con cifrado DPAPI local y **rotación automática de hasta 5 claves** ante límites de cuota.
 - **100 % offline en tu PC:** conéctalo a **Ollama**, **LM Studio** o **Jan**.
-- **Modo gratis opcional:** disponible directamente desde el selector de cerebro si quieres probarlo sin configurar una clave.
+- **Modo gratis opcional:** para empezar sin configurar una clave, con límite de uso. Si además guardaste una clave, entra ella cuando el modo gratis tarda o falla.
 - **Filtro inteligente por capacidades:** si el modelo elegido no soporta visión, N.O.V.I.X adapta automáticamente las herramientas disponibles.
 
 ### 🖥️ Control real de tu Windows y productividad
@@ -94,7 +95,7 @@ Di **«Hey Novix»**, pulsa **`Ctrl + M`** o abre su **isla flotante** con **`Ct
 </div>
 
 - **Avisos de tus apps en la isla:** recibe notificaciones de **WhatsApp, Telegram, Discord, Slack, Teams y Correo** directo en el orbe flotante (con **Modo privacidad** opcional para ocultar el contenido del mensaje).
-- **Vigilancia por palabras clave:** crea reglas como *«avísame si WhatsApp menciona reunión urgente»* o *«si Discord menciona deploy»* para que te alerte por voz e isla al instante, incluso en horario de silencio.
+- **Vigilancia por palabras clave:** crea reglas como *«avísame si WhatsApp menciona reunión urgente»* o *«si Discord menciona entrega»* para que te alerte por voz e isla al instante, incluso en horario de silencio.
 - **Personalización visual:** personaliza el orbe WebGL2 con dos tonos independientes (Polo A + Polo B) o elige entre 9 paletas curadas.
 
 ---
